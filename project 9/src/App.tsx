@@ -11,6 +11,7 @@ import { NetworkSecurity } from './modules/NetworkSecurity/NetworkSecurity';
 import { MalwareAnalysis } from './modules/MalwareAnalysis/MalwareAnalysis';
 import { UserProgress } from './components/UserProgress';
 import { ModuleRecommendation } from './components/ModuleRecommendation';
+import { MatrixRain } from './components/MatrixRain';
 import { 
   Shield, Mail, Lock, Network, Bug 
 } from 'lucide-react';
@@ -130,6 +131,8 @@ function AppContent() {
   return (
 
     <div className={`App ${isDark ? 'dark' : ''}`}>
+      <MatrixRain />
+      <div className="scanline-overlay" aria-hidden="true" />
       <Router>
         <Routes>
           <Route 
