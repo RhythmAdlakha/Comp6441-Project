@@ -30,7 +30,7 @@ const modules = [
     duration: '30 min',
     path: '/phishing-awareness',
     skills: ['Email Security', 'Social Engineering', 'Risk Assessment'],
-    color: 'linear-gradient(135deg, #06b6d4 0%, #0891b2 100%)',
+    color: 'linear-gradient(135deg, #0ff0fc 0%, #00b3c4 100%)',
     progress: 0
   },
   {
@@ -42,7 +42,7 @@ const modules = [
     duration: '25 min',
     path: '/password-security',
     skills: ['Authentication', 'Cryptography', 'Security Policies'],
-    color: 'linear-gradient(135deg, #10b981 0%, #059669 100%)',
+    color: 'linear-gradient(135deg, #00ff9d 0%, #00b36b 100%)',
     progress: 0
   },
   {
@@ -54,7 +54,7 @@ const modules = [
     duration: '45 min',
     path: '/threat-hunting',
     skills: ['Log Analysis', 'Pattern Recognition', 'Incident Response'],
-    color: 'linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%)',
+    color: 'linear-gradient(135deg, #ff2ec4 0%, #7c3aed 100%)',
     progress: 0
   },
   {
@@ -66,7 +66,7 @@ const modules = [
     duration: '40 min',
     path: '/network-security',
     skills: ['Network Analysis', 'Firewall Configuration', 'Port Scanning'],
-    color: 'linear-gradient(135deg, #06b6d4 0%, #0891b2 100%)',
+    color: 'linear-gradient(135deg, #0ff0fc 0%, #0091a8 100%)',
     progress: 0
   },
   {
@@ -78,7 +78,7 @@ const modules = [
     duration: '60 min',
     path: '/malware-analysis',
     skills: ['Static Analysis', 'Dynamic Analysis', 'Reverse Engineering'],
-    color: 'linear-gradient(135deg, #ef4444 0%, #dc2626 100%)',
+    color: 'linear-gradient(135deg, #ff3860 0%, #b3001f 100%)',
     progress: 0
   }
 ];
@@ -123,11 +123,11 @@ export const MainDashboard: React.FC<MainDashboardProps> = ({ userStats }) => {
           <div className="p-6">
             <div className="flex items-center gap-3 mb-8">
               <div className="logo-icon">
-                <GraduationCap className="w-5 h-5 text-white" />
+                <GraduationCap className="w-5 h-5 text-black" />
               </div>
               <div>
-                <h1 className="text-xl font-bold text-white">CyberSec Academy</h1>
-                <p className="text-sm text-gray-400">Training Library</p>
+                <h1 className="text-xl font-bold glitch" data-text="CYBER//ACADEMY">CYBER//ACADEMY</h1>
+                <p className="text-sm text-gray-400 terminal-cursor">root@academy:~$ training_lib</p>
               </div>
             </div>
 
@@ -249,8 +249,10 @@ export const MainDashboard: React.FC<MainDashboardProps> = ({ userStats }) => {
 
         {}
         <div className="mb-6">
-          <h2 className="text-2xl font-bold text-white mb-2">Training Modules</h2>
-          <p className="text-gray-400 mb-6">Build your cybersecurity expertise through hands-on learning</p>
+          <h2 className="text-2xl font-bold glitch" data-text="> TRAINING_MODULES" style={{ display: 'inline-block' }}>
+            &gt; TRAINING_MODULES
+          </h2>
+          <p className="text-gray-400 mb-6 mt-2">// initiate hands-on learning sequence to build your cybersecurity expertise</p>
         </div>
 
         <div className="module-grid">
